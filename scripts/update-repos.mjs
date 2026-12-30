@@ -7,7 +7,8 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 const OWNERS = ['jheremysebastian17', 'jheremysanchez7e9-web'];
-const SKIP = /^(PersonalPortfolio|FRPortfolio_JSM|.*\.github\.io)$/i; // portfolios themselves, not projects
+// Portfolios themselves, plus class exercises kept off the portfolio (no admin access to tag them no-portfolio).
+const SKIP = /^(PersonalPortfolio|FRPortfolio_JSM|.*\.github\.io|TA08_Calculadoraestalvienergetic)$/i;
 
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'portfolio-repos-updater' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
