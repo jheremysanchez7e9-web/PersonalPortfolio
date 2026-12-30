@@ -25,7 +25,7 @@ Built from scratch with no frameworks, build tools, or npm dependencies.
 - **New projects are added automatically:** the daily workflow runs `scripts/update-repos.mjs`, which finds every public, non-fork repo with **GitHub Pages enabled** in both GitHub accounts and adds it as a card (title, description, language/topics, category, stars, demo and repo links). New projects also get a screenshot taken by `scripts/screenshot.mjs` (Playwright). To keep a repo off the portfolio, add the topic `no-portfolio`. Hand-written cards in `index.html` (with `data-repo="owner/name"`) take precedence and keep their translated texts.
 - **Command palette (Ctrl+K):** jump to any section or project, switch theme or language, download the CV.
 - **Terminal easter egg:** press the <kbd>`</kbd> key (or pick it in the palette) and type `help`.
-- **Link previews:** Open Graph / Twitter card with `img/og.png` (1200×630).
+- **Link previews:** Open Graph / Twitter card with `img/og-v2.png` (1200×630).
 - **Certifications synced from Credly:** a GitHub Action (`.github/workflows/certs.yml`) runs `scripts/update-certs.mjs` daily and regenerates `certs.json` from the public Credly profile. Each badge is shown as a card with a verification link and can be saved as a one-page PDF. To link an official PDF instead, add it as `certs/<slug>.pdf` (the slug is in `certs.json`). Certificates not on Credly (e.g. Cambridge B2 First) live in `certs-manual.json` and are merged in by the same script; with `"url": null` the card shows no buttons, and `"external": true` lists them under a separate "Other certifications" block.
 - **Animated education timeline** in the About view.
 - **CV download:** one-click PDF.
@@ -60,7 +60,7 @@ Built from scratch with no frameworks, build tools, or npm dependencies.
 ├── jheremysanchezCVe.pdf   # Resume
 ├── img/
 │   ├── logo.png            # Favicon
-│   ├── og.png              # Link preview image
+│   ├── og-v2.png           # Link preview image
 │   └── projects/           # Project screenshots
 └── README.md
 ```
